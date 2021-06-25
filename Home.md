@@ -49,3 +49,4 @@ Daha sonra referanslardan raspberry pi configuration sayfasına girerek interfac
 * Böylece istemci tarafındaki kodumuz tamamlanmış oldu.
 * Artık sistemimizi çalıştırabiliriz.
 # Yapılan Tüm İşlemlere Ait Görseller Aşağıda Verilmiştir
+![](https://github.com/iRFAN-ERDEM-X/Labview-Destekli-Nesnelerin-Interneti-Bak---yla-TCP-IP-Uygulamas-/blob/main/Ekran%20Fotolar%C4%B1/1624206792247.jpg)
