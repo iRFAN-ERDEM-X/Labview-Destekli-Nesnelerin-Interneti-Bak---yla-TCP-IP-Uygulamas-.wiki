@@ -49,3 +49,4 @@ Daha sonra referanslardan raspberry pi configuration sayfasına girerek interfac
 * Böylece istemci tarafındaki kodumuz tamamlanmış oldu.
 * Artık sistemimizi çalıştırabiliriz.
 # Yapılan Tüm İşlemlere Ait Görseller Aşağıda Verilmiştir
+  Projeye ait görseller en kısa sürede yüklenecektir...
